@@ -16,6 +16,12 @@ dist-ssr
 .vscode/*
 !.vscode/settings.json
 .idea
+.agent
+.agents
+.claude
+.cursor
+.gemini
+.github/skills
 .DS_Store
 *.suo
 *.ntvs*

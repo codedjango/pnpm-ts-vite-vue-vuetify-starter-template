@@ -62,3 +62,6 @@ minimumReleaseAgeExclude:
   - '@vue/language-core@3.3.13 || 3.3.14'
   - vue-tsc@3.3.13 || 3.3.14
   - pinia@4.1.0
+permissions:
+  vue-router:
+    skills: true
